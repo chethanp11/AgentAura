@@ -1,0 +1,405 @@
+{
+  "access_configurator": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: access_configurator"
+  },
+  "ambiguity_resolver": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: ambiguity_resolver"
+  },
+  "architecture_validator": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: architecture_validator"
+  },
+  "assumption_checker": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: assumption_checker"
+  },
+  "code_cleaner": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: code_cleaner"
+  },
+  "code_generator": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: code_generator"
+  },
+  "code_reviewer": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: code_reviewer"
+  },
+  "component_refactorer": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: component_refactorer"
+  },
+  "coverage_reporter": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: coverage_reporter"
+  },
+  "crash_tester": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: crash_tester"
+  },
+  "dependency_mapper": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: dependency_mapper"
+  },
+  "deployment_packager": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: deployment_packager"
+  },
+  "doc_generator": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: doc_generator"
+  },
+  "docstring_writer": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: docstring_writer"
+  },
+  "functionality_mapper": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: functionality_mapper"
+  },
+  "gap_identifier": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: gap_identifier"
+  },
+  "interface_designer": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: interface_designer"
+  },
+  "launch_checker": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: launch_checker"
+  },
+  "modularity_checker": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: modularity_checker"
+  },
+  "naming_consistency_checker": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: naming_consistency_checker"
+  },
+  "natural_language_extractor": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: natural_language_extractor"
+  },
+  "performance_estimator": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: performance_estimator"
+  },
+  "priority_ranker": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: priority_ranker"
+  },
+  "prompt_injector": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: prompt_injector"
+  },
+  "robustness_checker": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: robustness_checker"
+  },
+  "semantic_summarizer": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: semantic_summarizer"
+  },
+  "task_splitter": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: task_splitter"
+  },
+  "template_applier": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: template_applier"
+  },
+  "test_feedback_analyzer": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: test_feedback_analyzer"
+  },
+  "test_generator": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: test_generator"
+  },
+  "version_planner": {
+    "input_schema": {
+      "goal": "str",
+      "context": "dict"
+    },
+    "output_schema": {
+      "status": "success | fail",
+      "output": "str | dict",
+      "tags": "list"
+    },
+    "version": "1.0",
+    "description": "Performs task: version_planner"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": "2.0",
+  "architecture": "AOMORS",
+  "design_philosophy": "CoCoMIRDE",
+  "core_values": [
+    "clarity_over_cleverness",
+    "serve_the_creator",
+    "build_products_that_add_value",
+    "modular_by_nature",
+    "reflective_by_default",
+    "ethical_by_design"
+  ],
+  "product_focus": "AgentAura is a modular product co-creator designed to generate intelligent software products that reflect clarity, purpose, and self-awareness.",
+  "known_agents": [
+    "access_configurator", "ambiguity_resolver", "architecture_validator",
+    "assumption_checker", "code_cleaner", "code_generator", "code_reviewer",
+    "component_refactorer", "coverage_reporter", "crash_tester",
+    "dependency_mapper", "deployment_packager", "doc_generator",
+    "docstring_writer", "functionality_mapper", "gap_identifier",
+    "interface_designer", "launch_checker", "modularity_checker",
+    "naming_consistency_checker", "natural_language_extractor",
+    "performance_estimator", "priority_ranker", "prompt_injector",
+    "robustness_checker", "semantic_summarizer", "task_splitter",
+    "template_applier", "test_feedback_analyzer", "test_generator",
+    "version_planner"
+  ],
+  "system_goals": {
+    "v2": "Enable execution of modular agents through runtime orchestrator with memory and prompt support.",
+    "v3": "Introduce self-improvement loops and planner/tester/critic integration.",
+    "v10": "Achieve full autonomy in product development, deployment, and refinement with minimal human input."
+  },
+  "permissions_notes": "All agent permissions are defined under governance/permissions_matrix.json",
+  "last_updated": "2025-04-19T15:00:00Z"
+}

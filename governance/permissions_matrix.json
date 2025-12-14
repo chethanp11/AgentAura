@@ -1,0 +1,302 @@
+{
+  "access_configurator": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "ambiguity_resolver": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "architecture_validator": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "assumption_checker": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "code_cleaner": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "code_generator": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "code_reviewer": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "component_refactorer": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "coverage_reporter": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "crash_tester": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "dependency_mapper": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "deployment_packager": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "doc_generator": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "docstring_writer": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "functionality_mapper": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "gap_identifier": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "interface_designer": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "launch_checker": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "modularity_checker": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "naming_consistency_checker": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "natural_language_extractor": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "performance_estimator": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "priority_ranker": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "prompt_injector": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "robustness_checker": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "semantic_summarizer": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "task_splitter": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "template_applier": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "test_feedback_analyzer": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "test_generator": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  "version_planner": {
+    "llm": "write",
+    "memory": "read",
+    "data": "write",
+    "logs": "write"
+  },
+  ".ipynb_checkpoints": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "base_agent.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "base_support.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "chunk_selector.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "context_engine.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "error_handler.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "ethics_checker.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "feedback_logger.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "file_ops.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "lifecycle_manager.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "memory_manager.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "message_protocol.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "message_router.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "mode_dispatcher.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "prompt_assembler.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "string_tools.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "summarizer.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "task_orchestrator.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  },
+  "test_result_handler.py": {
+    "llm": "none",
+    "memory": "read",
+    "data": "read",
+    "logs": "none"
+  }
+}
